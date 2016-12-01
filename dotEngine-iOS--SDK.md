@@ -40,7 +40,7 @@ sdk api 主要包含两部分, `DotEngineKit` 是dotEngine的主体操作类, `D
 
 
 
-##### 创建DotEngineKit实例
+### 创建DotEngineKit实例
 
 `+(instancetype)sharedInstanceWithDelegate:(id<DotEngineDelegate>)delegate;`
 
@@ -48,7 +48,7 @@ sdk api 主要包含两部分, `DotEngineKit` 是dotEngine的主体操作类, `D
 
 
 
-##### 开启本地音视频
+### 开启本地音视频
 
 `-(void)startLocalMedia;`
 
@@ -56,7 +56,7 @@ sdk api 主要包含两部分, `DotEngineKit` 是dotEngine的主体操作类, `D
 
 
 
-关闭本地音视频
+### 关闭本地音视频
 
 `-(void)stopLocalMedia;`
 
@@ -64,7 +64,7 @@ sdk api 主要包含两部分, `DotEngineKit` 是dotEngine的主体操作类, `D
 
 
 
-##### 加入房间
+### 加入房间
 
 `-(void)joinRoomWithToken:(NSString*)token;`
 
@@ -74,7 +74,7 @@ sdk api 主要包含两部分, `DotEngineKit` 是dotEngine的主体操作类, `D
 
 
 
-##### 离开房间
+### 离开房间
 
 `-(void)leaveRoom;`
 
@@ -84,7 +84,7 @@ sdk api 主要包含两部分, `DotEngineKit` 是dotEngine的主体操作类, `D
 
 
 
-##### 设置本地音视频发送质量 
+### 设置本地音视频发送质量 
 
 `-(void)setupVideoProfile:(DotEngineVideoProfile)profile;`
 
@@ -136,7 +136,7 @@ typedef NS_ENUM(NSInteger, DotEngineVideoProfile)
 
 
 
-##### 设置音视频采集模式
+### 设置音视频采集模式
 
 `-(void)setCaptureMode:(DotEngineCaptureMode)captureMode;`
 
@@ -164,7 +164,7 @@ DotEngine_Capture_Custom_Video_Audio: 为自定义音频和视频,  此模式暂
 
 
 
-##### 切换前后摄像头
+### 切换前后摄像头
 
 `-(void)switchCamera;`
 
@@ -172,7 +172,7 @@ DotEngine_Capture_Custom_Video_Audio: 为自定义音频和视频,  此模式暂
 
 
 
-##### 视频切换
+### 视频切换
 
 `-(void)enableVideo:(BOOL)enable;`
 
@@ -180,7 +180,7 @@ DotEngine_Capture_Custom_Video_Audio: 为自定义音频和视频,  此模式暂
 
 
 
-##### 音频切换
+### 音频切换
 
 `-(void)enableAudio:(BOOL)enable;`
 
@@ -188,7 +188,7 @@ DotEngine_Capture_Custom_Video_Audio: 为自定义音频和视频,  此模式暂
 
 
 
-##### 得到某个用户的音频状态
+### 得到某个用户的音频状态
 
 `-(BOOL)isAudioEnable:(NSString*)userId;`
 
@@ -196,9 +196,7 @@ DotEngine_Capture_Custom_Video_Audio: 为自定义音频和视频,  此模式暂
 
 
 
-##### 得到某个用户的视频状态
-
-
+### 得到某个用户的视频状态
 
 `-(BOOL)isVideoEnable:(NSString*)userId;`
 
@@ -206,13 +204,13 @@ DotEngine_Capture_Custom_Video_Audio: 为自定义音频和视频,  此模式暂
 
 
 
-##### 开启/关闭扬声器
+### 开启/关闭扬声器
 
 `-(void)enableSpeakerphone:(BOOL)enable;`
 
 
 
-##### 发送本地视频
+### 发送本地视频
 
 `-(void) sendSampleBuffer:(CMSampleBufferRef ) sampleBuffer;`
 
@@ -230,7 +228,7 @@ DotEngineDelegate 为一个delegate.  处理DotEngineKit的回调.
 
 
 
-##### 有用户加入房间
+### 有用户加入房间
 
 `-(void)dotEngine:(DotEngineKit*) engine didJoined:(NSString*)userId;`
 
@@ -238,7 +236,7 @@ DotEngineDelegate 为一个delegate.  处理DotEngineKit的回调.
 
 
 
-##### 有用户离开房间
+### 有用户离开房间
 
 `-(void)dotEngine:(DotEngineKit*) engine didLeave:(NSString*)userId;`
 
@@ -246,7 +244,7 @@ DotEngineDelegate 为一个delegate.  处理DotEngineKit的回调.
 
 
 
-##### 本地视频视图加入回调
+### 本地视频视图加入回调
 
 `-(void)dotEngine:(DotEngineKit*) engine  didAddLocalView:(UIView*)view;`
 
@@ -256,7 +254,7 @@ DotEngineDelegate 为一个delegate.  处理DotEngineKit的回调.
 
 
 
-##### 远程视频视图加入回调
+### 远程视频视图加入回调
 
 `-(void)dotEngine:(DotEngineKit*) engine  didAddRemoteView:(UIView*)view withUser:(NSString*)userId;`
 
@@ -266,7 +264,7 @@ DotEngineDelegate 为一个delegate.  处理DotEngineKit的回调.
 
 
 
-##### 本地视频视图移出回调
+### 本地视频视图移出回调
 
 `-(void)dotEngine:(DotEngineKit*) engine didRemoveLocalView:(UIView*)view;`
 
@@ -274,7 +272,7 @@ DotEngineDelegate 为一个delegate.  处理DotEngineKit的回调.
 
 
 
-##### 远程视频视图移出回调
+### 远程视频视图移出回调
 
 `-(void)dotEngine:(DotEngineKit*) engine didRemoveRemoteView:(UIView*)view withUser:(NSString*)userId;`
 
@@ -282,7 +280,7 @@ DotEngineDelegate 为一个delegate.  处理DotEngineKit的回调.
 
 
 
-##### 本地音频加入回调
+### 本地音频加入回调
 
 `-(void)dotEngineDidAddLocalAudioTrack;`
 
@@ -290,7 +288,7 @@ DotEngineDelegate 为一个delegate.  处理DotEngineKit的回调.
 
 
 
-##### 远程音频加入回调
+### 远程音频加入回调
 
 `-(void)dotEngine:(DotEngineKit *)engine didAddRemoteAudioTrack:(NSString*)userId;`
 
@@ -298,7 +296,7 @@ DotEngineDelegate 为一个delegate.  处理DotEngineKit的回调.
 
 
 
-##### 本地音频移出回调
+### 本地音频移出回调
 
 `-(void)dotEngineDidRemoveLocalAudioTrack;`
 
@@ -306,13 +304,13 @@ DotEngineDelegate 为一个delegate.  处理DotEngineKit的回调.
 
 
 
-##### 远程音频移出回调
+### 远程音频移出回调
 
 远程用户的音频移出的时候会调用此方法.  视频模式下可以不用处理.
 
 
 
-##### 用户静音/关闭静音回调
+### 用户静音/关闭静音回调
 
 `-(void)dotEngine:(DotEngineKit*)engine didEnableAudio:(BOOL)enable userId:(NSString*)userId;`
 
@@ -320,7 +318,7 @@ DotEngineDelegate 为一个delegate.  处理DotEngineKit的回调.
 
 
 
-##### 用户关闭视频/打开视频回调
+### 用户关闭视频/打开视频回调
 
 `-(void)dotEngine:(DotEngineKit*)engine didEnableVideo:(BOOL)enable userId:(NSString*)userId;`
 
@@ -328,7 +326,7 @@ DotEngineDelegate 为一个delegate.  处理DotEngineKit的回调.
 
 
 
-##### 错误回调
+### 错误回调
 
 `-(void)dotEngine:(DotEngineKit*) engine didOccurError:(int)errorCode;`
 
@@ -336,7 +334,7 @@ DotEngineDelegate 为一个delegate.  处理DotEngineKit的回调.
 
 
 
-##### 本地AudioFrame 回调
+### 本地AudioFrame 回调
 
 `-(void)dotEngine:(DotEngineKit*)engine onLocalAudioFrame:(DotEngineAudioFrame*)frame;`
 
@@ -346,7 +344,7 @@ DotEngineDelegate 为一个delegate.  处理DotEngineKit的回调.
 
 
 
-##### 远程AudioFrame 回调
+### 远程AudioFrame 回调
 
 `-(void)dotEngine:(DotEngineKit*)engine onRemoteAudioFrame:(DotEngineAudioFrame*)frame userId:(NSString*)userId;`
 
@@ -356,7 +354,7 @@ DotEngineDelegate 为一个delegate.  处理DotEngineKit的回调.
 
 
 
-##### 本地VideoFrame 回调
+### 本地VideoFrame 回调
 
 `-(void)dotEngine:(DotEngineKit*)engine onLocalVideoFrame:(DotEngineVideoFrame*)frame;`
 
@@ -366,7 +364,7 @@ DotEngineDelegate 为一个delegate.  处理DotEngineKit的回调.
 
 
 
-##### 远程VideoFrame 回调
+### 远程VideoFrame 回调
 
 `-(void)dotEngine:(DotEngineKit*)engine onRemoteVideoFrame:(DotEngineVideoFrame*)frame userId:(NSString*)userId;`
 
