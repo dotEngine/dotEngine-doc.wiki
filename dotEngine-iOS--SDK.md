@@ -306,6 +306,8 @@ DotEngineDelegate 为一个delegate.  处理DotEngineKit的回调.
 
 ### 远程音频移出回调
 
+`-(void)dotEngine:(DotEngineKit *)engine  didRemoveRemoteAudioTrack:(NSString *)userId;`
+
 远程用户的音频移出的时候会调用此方法.  视频模式下可以不用处理.
 
 
