@@ -52,7 +52,7 @@ sdk api 主要包含两部分, `DotEngineKit` 是dotEngine的主体操作类, `D
 
 `-(void)startLocalMedia;`
 
-该方法初始化本地的音视频, 可以用来在加入房间之前进行视频的预览. 如果不调用此方法, joinRoom方法会自动初始化本地的音视频. 此方法会产生 #todo 回调
+该方法初始化本地的音视频, 可以用来在加入房间之前进行视频的预览. 如果不调用此方法, joinRoom方法会自动初始化本地的音视频. 此方法会产生 `dotEngineDidAddLocalAudioTrack` `didAddLocalView` 回调
 
 
 
@@ -60,7 +60,7 @@ sdk api 主要包含两部分, `DotEngineKit` 是dotEngine的主体操作类, `D
 
 `-(void)stopLocalMedia;`
 
-该方法结束本地的音视频, 需要在调用leaveRoom之后调用. 此方法会产生 ### 回调
+该方法结束本地的音视频, 需要在调用leaveRoom之后调用. 此方法会产生`dotEngineDidRemoveLocalAudioTrack` `didRemoveLocalView`回调
 
 
 
@@ -70,7 +70,7 @@ sdk api 主要包含两部分, `DotEngineKit` 是dotEngine的主体操作类, `D
 
 加入一个房间, 房间和用户信息已经包含在token中, dotEngine的服务端会自动匹配.  token每次从服务端获取.
 
-为防止token泄露,最好不要重复使用token. 此方法会产生回调 ### todo
+为防止token泄露,最好不要重复使用token. 此方法会产生`didJoined`回调  
 
 
 
@@ -80,7 +80,7 @@ sdk api 主要包含两部分, `DotEngineKit` 是dotEngine的主体操作类, `D
 
 离开一个房间,  此方法并不会停止本地音视频, 如果要关闭本地视频预览, 在调用leaveRoom后调stopLocalMedia.
 
-此方法会产生回调### todo.
+此方法会产生`didLeave`回调.
 
 
 
@@ -176,7 +176,7 @@ DotEngine_Capture_Custom_Video_Audio: 为自定义音频和视频,  此模式暂
 
 `-(void)enableVideo:(BOOL)enable;`
 
-在房间里用户有可能需要在音视频的切换,此方法可以动态的开关视频.  调用此方法后, 状态会传播给房间内其他的用户.  此方法会产生回调#todo
+在房间里用户有可能需要在音视频的切换,此方法可以动态的开关视频.  调用此方法后, 状态会传播给房间内其他的用户.  此方法会产生`didEnableVideo` 回调
 
 
 
@@ -184,7 +184,7 @@ DotEngine_Capture_Custom_Video_Audio: 为自定义音频和视频,  此模式暂
 
 `-(void)enableAudio:(BOOL)enable;`
 
-静音模式和非静音模式的切换, 调用此方法后, 状态会传播给房间内其他的用户. 此方法会产生回调# todo
+静音模式和非静音模式的切换, 调用此方法后, 状态会传播给房间内其他的用户. 此方法会产生`didEnableAudio`回调
 
 
 
