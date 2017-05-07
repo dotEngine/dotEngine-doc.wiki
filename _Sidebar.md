@@ -1,4 +1,4 @@
-* [快速入门](https://github.com/dotEngine/dotEngine-doc/wiki)
+* [介绍](https://github.com/dotEngine/dotEngine-doc/wiki)
 * 客户端SDK
   * [dotEngine iOS SDK 文档](https://github.com/dotEngine/dotEngine-doc/wiki/dotEngine-iOS--SDK)
   * [dotEngine Android SDK 文档](https://github.com/dotEngine/dotEngine-doc/wiki/dotEngine--Android--SDK)
